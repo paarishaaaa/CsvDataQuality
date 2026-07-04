@@ -1,0 +1,36 @@
+GOAL 1:
+Title: MCP and Semantic Kernel Foundations with Data Quality Prototype
+description: I will build a strong working understanding of MCP servers, Semantic Kernel, prompts, and skills by applying them to a practical data quality use case.
+Goals
+Develop a working MCP-based prototype that ingests a file-path of a locally saved CSV file with data and performs key data quality checks
+
+→ Coverage analysis (identify missing/null values), attribute cardinality (distinct value counts per attribute), and referential integrity validation (Manager ID as a foreign key) (ensure all manager IDs map to valid employee records).
+Apply Semantic Kernel concepts (prompts + skills) to orchestrate intelligent responses instead of hardcoded logic
+Demonstrate clear understanding of MCP architecture by mapping host, client, server, and tools in the implementation
+Ensure secure handling of input data
+
+→ No sensitive data exposure, proper input validation, and controlled data processing aligned with Microsoft security expectations
+
+I’m prioritizing learning by building, debugging, and iterating. The focus isn’t just on making something work, but on deeply understanding how these systems are structured so I can build more complex and robust solutions going forward.
+
+GOAL:2
+Title: Astra Integration & Conversational Agent Development
+description:I will build a strong understanding of Astra by hosting it locally and integrating it into a working conversational agent flow. The focus is on designing an end-to-end interaction where a front-end agent communicates with Astra to interpret user queries and return structured responses based on defined use cases.
+ Goals
+Set up and host Astra locally to support agent interactions
+→ Successfully run and integrate Astra within the development workflow
+Build a conversational flow between a front-end agent and Astra
+→ Enable seamless exchange where user input is processed and routed correctly
+Implement intent extraction and response generation using prompts and skills
+→ Ensure the agent can correctly interpret queries related to HR attributes and return relevant responses
+Deliver scoped HR-related capabilities aligned with the spec document
+→ All supported use cases are implemented and validated against expected behaviour
+Ensure secure and controlled handling of interactions
+→ Inputs are validated, responses are scoped, and no unintended data exposure occurs
+
+
+How will your actions and behaviors help you reach your goals?
+I’m approaching this goal with a strong bias toward action. One of the biggest shifts I’ve made during my internship is becoming comfortable starting to build even without complete clarity upfront. Working with my manager and team helped me realize that progress comes faster through iteration and hands-on exploration. I now approach problems by breaking them down, experimenting, and continuously refining based on what works and what doesn’t.
+
+I also make it a point to stay curious and ask questions early. The team environment has made this easier — I’ve felt supported and never judged for not knowing something, which has encouraged me to be more open, collaborative, and proactive in seeking feedback.
+At the same time, I focus on moving quickly toward a working solution and then improving it with better structure, correctness, and security. This helps me balance speed with quality and ensures consistent, meaningful progress toward my goals.

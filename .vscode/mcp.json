@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"csvDQ": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"${workspaceFolder}"
+			]
+		}
+	},
+	"inputs": []
+}

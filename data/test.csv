@@ -1,0 +1,21 @@
+EmployeeID,Name,ManagerID,Department,Location,Age
+E001,Alice Johnson,,Engineering,Seattle,52
+E002,Bob Smith,E001,Engineering,Seattle,41
+E003,Carla Mendez,E001,Engineering,Redmond,38
+E004,David Chen,E002,Engineering,Seattle,29
+E005,Emma Patel,E002,Engineering,Remote,33
+E006,Farah Khan,,Sales,New York,47
+E007,George Wright,E006,Sales,New York,35
+E008,Hannah Lee,E07785,Sales,Boston,23
+E009,Ivan Petrov,E006,Sales,New York,44
+E010,Julia Rossi,E099,Marketing,Chicago,31
+E011,Kevin Park,E010,Marketing,Chicago,26
+E012,Linda Garcia,E010,Marketing,Remote,39
+E013,Mohammed Ali,,Finance,London,55
+E014,Nina Brown,E013,Finance,London,42
+E015,Omar Said,E013,Finance,Dubai,37
+E016,Priya Nair,E013,Finance,London,30
+E017,Quentin Hayes,E777,Engineering,Remote,34
+E018,Rachel Kim,E004,Engineering,Seattle,27
+E019,Samir Das,E007,Sales,Boston,32
+E020,Tina Wallace,E014,Finance,London,45
